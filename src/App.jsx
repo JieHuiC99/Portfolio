@@ -56,183 +56,81 @@ export default function App() {
                   <p className="mt-4 leading-relaxed text-gray-300">
                  Second-year Computer Science student with leadership experience in university organizations and a strong passion for front-end development. Eager to apply technical and collaborative skills through an internship opportunity in a professional environment. </p>
                 </section>
+                
 {/* Projects Section */}
 <section id="projects" className="px-8 py-10">
   <h2 className="text-3xl font-semibold border-b-2 border-[#385E75] pb-3 mb-6">
     Projects
   </h2>
 
-  <div className="flex space-x-8 overflow-x-auto pb-6 scrollbar-thin scrollbar-thumb-[#385E75]/50 scrollbar-track-[#1C1C1C]/20">
+  <div className="flex space-x-8 overflow-x-auto overflow-visible pb-6 scrollbar-thin scrollbar-thumb-[#385E75]/50 scrollbar-track-[#1C1C1C]/20">
     
-    {/* Project 1 */}
-    <motion.div
-      className="flex-shrink-0 w-[25rem] bg-[#2A2A2A] p-6 rounded-2xl shadow-md border border-[#385E75]/40 
-                 hover:shadow-[0_0_25px_rgba(56,94,117,0.6)] hover:border-[#5FA8D3] 
-                 transition-all duration-300 ease-out flex flex-col"
-      whileHover={{ scale: 1.05 }}
-    >
-      <h3 className="text-2xl font-bold text-[#A8C7D9] mb-2">
-        NutriCycle: Food Donation Prototype
-      </h3>
-      <img
-        src="/images/NutriCycle.png"
-        alt="NutriCycle Prototype"
-        className="w-full h-56 object-cover rounded-lg my-4 border border-[#385E75]/30"
-      />
-      <p className="text-gray-300 leading-relaxed mb-4">
-        Designed and implemented a Scala OOP-based food donation system using FXML for the interface, enabling meal tracking, rewards, and reports aligned with SDG 2: Zero Hunger.
-      </p>
-      <a
-        href="https://github.com/JieHuiC99/OOP-Scala-Final-Project"
-        target="_blank"
-        rel="noopener noreferrer"
-        className="text-[#5FA8D3] hover:text-[#A8C7D9] font-medium transition self-start"
+    {[
+      {
+        title: "NutriCycle: Food Donation Prototype",
+        img: "/images/NutriCycle.png",
+        desc: "Designed and implemented a Scala OOP-based food donation system using FXML for the interface, enabling meal tracking, rewards, and reports aligned with SDG 2: Zero Hunger.",
+        github: "https://github.com/JieHuiC99/OOP-Scala-Final-Project"
+      },
+      {
+        title: "TopCruit: Talent Acquisition Website",
+        img: "/images/TopCruit.png",
+        desc: "Developed the frontend using HTML, CSS, and JavaScript, with a Node.js and JSON-based backend for user authentication.",
+        github: "https://github.com/JieHuiC99/TopCruit"
+      },
+      {
+        title: "Bird-Themed Electron Timer App",
+        img: "/images/Timer.png",
+        desc: "Developed a bird-themed timer desktop app using Electron, Node.js, HTML, CSS, and JSON for state management.",
+        github: "https://github.com/JieHuiC99/Bird-Themed-Timer"
+      },
+      {
+        title: "CTTech: Tech E-Commerce Website",
+        img: "/images/CTTech.png",
+        desc: "Built a responsive homepage for a tech accessories e-commerce site using HTML, CSS, and JavaScript.",
+        github: "https://github.com/JieHuiC99/CTTech-E-Commerce-Website"
+      },
+      {
+        title: "EduHub: Classroom Management System",
+        img: "/images/EduHub.png",
+        desc: "Created a classroom management system for attendance and timetables using Python with a responsive web interface.",
+        github: "https://github.com/JieHuiC99/EduHub-Classroom-Management-System"
+      },
+      {
+        title: "Pokémon Ga Ole: Console Battle Game",
+        img: "/images/Pokemon.png",
+        desc: "Developed a console-based Pokémon battle game using Java and OOP principles, implementing Pokémon classes, abilities, and combat logic.",
+        github: "https://github.com/JieHuiC99/Pokemon-Ga-Ole"
+      }
+    ].map((project, index) => (
+      <motion.div
+        key={index}
+        className="flex-shrink-0 w-[25rem] bg-[#2A2A2A] p-6 rounded-2xl shadow-md border border-[#385E75]/40 
+                   hover:shadow-[0_0_25px_rgba(56,94,117,0.6)] hover:border-[#5FA8D3] 
+                   transition-all duration-300 ease-out flex flex-col"
+        whileHover={{ scale: 1.05 }}
+        style={{ transformOrigin: "center center" }}
       >
-        🔗 View on GitHub
-      </a>
-    </motion.div>
-
-    {/* Project 2 */}
-    <motion.div
-      className="flex-shrink-0 w-[25rem] bg-[#2A2A2A] p-6 rounded-2xl shadow-md border border-[#385E75]/40 
-                 hover:shadow-[0_0_25px_rgba(56,94,117,0.6)] hover:border-[#5FA8D3] 
-                 transition-all duration-300 ease-out flex flex-col"
-      whileHover={{ scale: 1.05 }}
-    >
-      <h3 className="text-2xl font-bold text-[#A8C7D9] mb-2">
-        TopCruit: Talent Acquisition Website
-      </h3>
-      <img
-        src="/images/TopCruit.png"
-        alt="TopCruit Project"
-        className="w-full h-56 object-cover rounded-lg my-4 border border-[#385E75]/30"
-      />
-      <p className="text-gray-300 leading-relaxed mb-4">
-        Developed the frontend using HTML, CSS, and JavaScript, with a Node.js and JSON-based backend for user authentication.
-      </p>
-      <a
-        href="https://github.com/JieHuiC99/TopCruit"
-        target="_blank"
-        rel="noopener noreferrer"
-        className="text-[#5FA8D3] hover:text-[#A8C7D9] font-medium transition self-start"
-      >
-        🔗 View on GitHub
-      </a>
-    </motion.div>
-
-    {/* Project 3 */}
-    <motion.div
-      className="flex-shrink-0 w-[25rem] bg-[#2A2A2A] p-6 rounded-2xl shadow-md border border-[#385E75]/40 
-                 hover:shadow-[0_0_25px_rgba(56,94,117,0.6)] hover:border-[#5FA8D3] 
-                 transition-all duration-300 ease-out flex flex-col"
-      whileHover={{ scale: 1.05 }}
-    >
-      <h3 className="text-2xl font-bold text-[#A8C7D9] mb-2">
-        Bird-Themed Electron Timer App
-      </h3>
-      <img
-        src="/images/Timer.png"
-        alt="Bird-Themed Timer App"
-        className="w-full h-56 object-cover rounded-lg my-4 border border-[#385E75]/30"
-      />
-      <p className="text-gray-300 leading-relaxed mb-4">
-        Developed a bird-themed timer desktop app using Electron, Node.js, HTML, CSS, and JSON for state management.
-      </p>
-      <a
-        href="https://github.com/JieHuiC99/Bird-Themed-Timer"
-        target="_blank"
-        rel="noopener noreferrer"
-        className="text-[#5FA8D3] hover:text-[#A8C7D9] font-medium transition self-start"
-      >
-        🔗 View on GitHub
-      </a>
-    </motion.div>
-
-    {/* Project 4 */}
-    <motion.div
-      className="flex-shrink-0 w-[25rem] bg-[#2A2A2A] p-6 rounded-2xl shadow-md border border-[#385E75]/40 
-                 hover:shadow-[0_0_25px_rgba(56,94,117,0.6)] hover:border-[#5FA8D3] 
-                 transition-all duration-300 ease-out flex flex-col"
-      whileHover={{ scale: 1.05 }}
-    >
-      <h3 className="text-2xl font-bold text-[#A8C7D9] mb-2">
-        CTTech: Tech E-Commerce Website
-      </h3>
-      <img
-        src="/images/CTTech.png"
-        alt="CTTech E-Commerce"
-        className="w-full h-56 object-cover rounded-lg my-4 border border-[#385E75]/30"
-      />
-      <p className="text-gray-300 leading-relaxed mb-4">
-        Built a responsive homepage for a tech accessories e-commerce site using HTML, CSS, and JavaScript.
-      </p>
-      <a
-        href="https://github.com/JieHuiC99/CTTech-E-Commerce-Website"
-        target="_blank"
-        rel="noopener noreferrer"
-        className="text-[#5FA8D3] hover:text-[#A8C7D9] font-medium transition self-start"
-      >
-        🔗 View on GitHub
-      </a>
-    </motion.div>
-
-    {/* Project 5 */}
-    <motion.div
-      className="flex-shrink-0 w-[25rem] bg-[#2A2A2A] p-6 rounded-2xl shadow-md border border-[#385E75]/40 
-                 hover:shadow-[0_0_25px_rgba(56,94,117,0.6)] hover:border-[#5FA8D3] 
-                 transition-all duration-300 ease-out flex flex-col"
-      whileHover={{ scale: 1.05 }}
-    >
-      <h3 className="text-2xl font-bold text-[#A8C7D9] mb-2">
-        EduHub: Classroom Management System
-      </h3>
-      <img
-        src="/images/EduHub.png"
-        alt="EduHub Project"
-        className="w-full h-56 object-cover rounded-lg my-4 border border-[#385E75]/30"
-      />
-      <p className="text-gray-300 leading-relaxed mb-4">
-        Created a classroom management system for attendance and timetables using Python with a responsive web interface.
-      </p>
-      <a
-        href="https://github.com/JieHuiC99/EduHub-Classroom-Management-System"
-        target="_blank"
-        rel="noopener noreferrer"
-        className="text-[#5FA8D3] hover:text-[#A8C7D9] font-medium transition self-start"
-      >
-        🔗 View on GitHub
-      </a>
-    </motion.div>
-
-    {/* Project 6 */}
-    <motion.div
-      className="flex-shrink-0 w-[25rem] bg-[#2A2A2A] p-6 rounded-2xl shadow-md border border-[#385E75]/40 
-                 hover:shadow-[0_0_25px_rgba(56,94,117,0.6)] hover:border-[#5FA8D3] 
-                 transition-all duration-300 ease-out flex flex-col"
-      whileHover={{ scale: 1.05 }}
-    >
-      <h3 className="text-2xl font-bold text-[#A8C7D9] mb-2">
-        Pokémon Ga Ole: Console Battle Game
-      </h3>
-      <img
-        src="/images/Pokemon.png"
-        alt="Pokémon Console Game"
-        className="w-full h-56 object-cover rounded-lg my-4 border border-[#385E75]/30"
-      />
-      <p className="text-gray-300 leading-relaxed mb-4">
-        Developed a console-based Pokémon battle game using Java and OOP principles, implementing Pokémon classes, abilities, and combat logic.
-      </p>
-      <a
-        href="https://github.com/JieHuiC99/Pokemon-Ga-Ole"
-        target="_blank"
-        rel="noopener noreferrer"
-        className="text-[#5FA8D3] hover:text-[#A8C7D9] font-medium transition self-start"
-      >
-        🔗 View on GitHub
-      </a>
-    </motion.div>
+        <h3 className="text-2xl font-bold text-[#A8C7D9] mb-2">{project.title}</h3>
+        <img
+          src={project.img}
+          alt={project.title}
+          className="w-full h-56 object-cover rounded-lg my-4 border border-[#385E75]/30"
+        />
+        <p className="text-gray-300 leading-relaxed mb-4">{project.desc}</p>
+        <a
+          href={project.github}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-[#5FA8D3] hover:text-[#A8C7D9] font-medium transition self-start"
+        >
+          🔗 View on GitHub
+        </a>
+      </motion.div>
+    ))}
   </div>
 </section>
+
 
 
 
