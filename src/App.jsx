@@ -58,6 +58,8 @@ export default function App() {
                 </section>
                 
 {/* Projects Section */}
+
+{/* Projects Section */}
 <section id="projects" className="px-8 py-10">
   <h2 className="text-3xl font-semibold border-b-2 border-[#385E75] pb-3 mb-6">
     Projects
