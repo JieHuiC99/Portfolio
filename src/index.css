@@ -3,13 +3,13 @@
 @tailwind utilities;
 
 :root {
-  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  font-family: "Space Grotesk", system-ui, Avenir, Helvetica, Arial, sans-serif;
   line-height: 1.5;
   font-weight: 400;
 
   color-scheme: dark;
   color: rgba(255, 255, 255, 0.87);
-  background-color: #1c1c1c;
+  background-color: #03040b;
 
   font-synthesis: none;
   text-rendering: optimizeLegibility;
@@ -22,10 +22,13 @@ html {
 }
 
 body {
-  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  font-family: "Space Grotesk", system-ui, Avenir, Helvetica, Arial, sans-serif;
   line-height: 1.5;
   font-weight: 400;
-  background-color: #1c1c1c;
+  /* No body background: html paints the page colour, and an opaque body
+     would cover the fixed -z-10 space scene. */
+  /* Sections slide sideways during planet-to-planet flights */
+  overflow-x: clip;
 }
 
 a {
@@ -44,16 +47,32 @@ button {
   cursor: pointer;
 }
 
+@layer components {
+  /* Frosted glass panel that lets the space scene show through */
+  .glass {
+    @apply bg-[#0a0f22]/75 border border-white/10 rounded-2xl shadow-[0_8px_32px_rgba(0,0,0,0.45)];
+  }
+  .glass-hover {
+    @apply transition duration-300 hover:border-comet/70 hover:shadow-[0_0_28px_rgba(95,168,211,0.35)];
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
 /* Slim, theme-matched scrollbar */
 ::-webkit-scrollbar {
   width: 10px;
   height: 10px;
 }
 ::-webkit-scrollbar-track {
-  background: #1c1c1c;
+  background: #03040b;
 }
 ::-webkit-scrollbar-thumb {
-  background-color: rgba(56, 94, 117, 0.6);
+  background-color: rgba(139, 92, 246, 0.5);
   border-radius: 999px;
 }
 ::-webkit-scrollbar-thumb:hover {
