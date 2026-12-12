@@ -33,7 +33,7 @@ export const socials = {
 
 export const about = {
   paragraph:
-    "Final-year Computer Science student at Sunway University (CGPA 3.9/4.0, 7× Dean's List) and full-stack developer. I recently completed a Technology Consultant internship in EY's Digital Engineering team, building and optimizing production web components on Sitecore CMS and testing API performance under high load. For my final year project I'm building Lotl, a voice-first AI language-learning app with Expo, Django REST and Supabase. Outside class I lead Sunway Tech Club as President and run design for the AWS Student Builder Group. I like shipping practical products quickly, with people who care about the details.",
+    "Final-year Computer Science student at Sunway University (CGPA 3.9/4.0, 6× Dean's List) and full-stack developer. I recently completed a Technology Consultant internship in EY's Digital Engineering team, building and optimizing production web components on Sitecore CMS and testing API performance under high load. For my final year project I'm building Lotl, a voice-first AI language-learning app with Expo, Django REST and Supabase. Outside class I lead Sunway Tech Club as President and run design for the AWS Student Builder Group. I like shipping practical products quickly, with people who care about the details.",
   stats: [
     { label: "CGPA", value: "3.9 / 4.0" },
     { label: "Expected Graduation", value: "Jan 2027" },
@@ -274,7 +274,7 @@ export const skillGroups = [
 
 // Headline achievements, shown in the strip under the hero.
 export const awards = [
-  { icon: "grad", title: "7× Dean's List", detail: "Sunway University · CGPA 3.9 / 4.0" },
+  { icon: "grad", title: "6× Dean's List", detail: "Sunway University · CGPA 3.9 / 4.0" },
   { icon: "star", title: "1 of 79 selected", detail: "from 590 applicants · Axiata Digital Leaders Programme" },
   { icon: "trophy", title: "SustHack Winner", detail: "Hackathon with Singapore Polytechnic" },
   { icon: "medal", title: "Outstanding Leadership", detail: "Student LIFE Awards 2026 · Sunway University" },
@@ -285,10 +285,10 @@ export const honours = [
   { icon: "medal", title: "Outstanding Leadership Award", org: "Student LIFE Awards · Sunway University", year: "2026" },
   {
     icon: "grad",
-    title: "7× Dean's List Award",
+    title: "6× Dean's List Award",
     org: "Sunway University",
     year: "2024 – 2026",
-    detail: "Apr & Sep 2024 · Jan, Apr & Sep 2025 · Apr & Sep 2026",
+    detail: "Apr & Sep 2024 · Jan, Apr & Sep 2025 · May 2026",
   },
   { icon: "users", title: "Ultimate Team Player Award", org: "Student LIFE Awards · Sunway University", year: "2025" },
   { icon: "trophy", title: "Winner, SustHack Hackathon", org: "Sunway University & Singapore Polytechnic", year: "2025" },

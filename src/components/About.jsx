@@ -9,7 +9,7 @@ const COUNTERS = [
   { label: "CGPA", value: 3.9, decimals: 1, suffix: " / 4.0" },
   { label: "Projects Shipped", value: 6, suffix: "+" },
   { label: "Certifications", value: certifications.length },
-  { label: "Dean's List Awards", value: 7, suffix: "×" },
+  { label: "Dean's List Awards", value: 6, suffix: "×" },
 ];
 
 // Counts up when scrolled into view. With animations off it shows the final
