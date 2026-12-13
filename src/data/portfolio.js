@@ -33,7 +33,7 @@ export const socials = {
 
 export const about = {
   paragraph:
-    "Final-year Computer Science student at Sunway University (CGPA 3.9/4.0, 6× Dean's List) and full-stack developer. I recently completed a Technology Consultant internship in EY's Digital Engineering team, building and optimizing production web components on Sitecore CMS and testing API performance under high load. For my final year project I'm building Lotl, a voice-first AI language-learning app with Expo, Django REST and Supabase. Outside class I lead Sunway Tech Club as President and run design for the AWS Student Builder Group. I like shipping practical products quickly, with people who care about the details.",
+    "Final-year Computer Science student at Sunway University (CGPA 3.9/4.0, 6× Dean's List) and full-stack developer. I recently completed a Technology Consultant internship in EY's Digital Engineering team, building and optimizing production web components on Sitecore CMS and testing API performance under high load. For my final year project I'm building a multimodal conversational AI app for language learning, with voice practice and FSRS-based revision, using Expo, Django REST and Supabase. Outside class I lead Sunway Tech Club as President and run design for the AWS Student Builder Group. I like shipping practical products quickly, with people who care about the details.",
   stats: [
     { label: "CGPA", value: "3.9 / 4.0" },
     { label: "Expected Graduation", value: "Jan 2027" },
@@ -164,7 +164,7 @@ export const experience = [
 // Featured projects get a large case-study card; the rest go in "Other projects".
 export const projects = [
   {
-    title: "Lotl: AI Language-Learning App",
+    title: "A Multimodal Conversational AI Approach for Language Learning with Voice Practice and FSRS-Based Revision",
     img: "/images/Lotl.webp",
     featured: true,
     label: "Final Year Project",
@@ -173,7 +173,7 @@ export const projects = [
     built:
       "A voice-first app where learners speak with an AI partner, get instant grammar feedback, and revise new words with FSRS spaced-repetition flashcards, plus roleplay scenarios and JLPT exam prep.",
     desc: "A voice-first app where learners speak with an AI partner, get instant grammar feedback and revise new words with FSRS spaced-repetition flashcards, plus roleplay and JLPT exam prep.",
-    impact: "Final year project · voice AI + spaced repetition",
+    impact: "Final year project · voice AI + FSRS spaced repetition",
     category: "Mobile",
     tags: ["Expo", "React Native", "TypeScript", "Django REST", "Supabase", "Groq API", "py-fsrs"],
   },
