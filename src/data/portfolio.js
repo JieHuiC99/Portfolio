@@ -165,7 +165,7 @@ export const experience = [
 export const projects = [
   {
     title: "Lotl: AI Language-Learning App",
-    img: null,
+    img: "/images/Lotl.webp",
     featured: true,
     label: "Final Year Project",
     problem:
@@ -179,7 +179,7 @@ export const projects = [
   },
   {
     title: "WalkLah: Pedestrian Navigation & Obstacle Reporting",
-    img: null,
+    img: "/images/WalkLah.webp",
     featured: true,
     label: "Full-stack · Maps",
     problem:
@@ -193,7 +193,7 @@ export const projects = [
   },
   {
     title: "KenaScam: Scam Awareness Platform",
-    img: null,
+    img: "/images/KenaScam.webp",
     featured: true,
     label: "ADLP for Girls Hackathon",
     problem:
@@ -259,16 +259,16 @@ export const projects = [
 
 export const skillGroups = [
   {
-    title: "Frontend & Mobile",
-    skills: ["React", "Next.js", "TypeScript", "Tailwind CSS", "React Native (Expo)", "HTML / CSS"],
+    title: "Frontend",
+    skills: ["React", "Next.js", "TypeScript", "Tailwind CSS"],
   },
   {
-    title: "Backend & Data",
-    skills: ["Node.js", "Python", "FastAPI", "Django REST", "Java", "SQL", "Supabase"],
+    title: "Languages & Backend",
+    skills: ["Python", "Java", "JavaScript", "Node.js", "SQL"],
   },
   {
     title: "Tools & Platforms",
-    skills: ["Git / GitHub", "Figma", "Sitecore CMS", "OpenAI SDK", "MapLibre", "Azure"],
+    skills: ["Supabase", "GitHub", "Figma"],
   },
 ];
 
